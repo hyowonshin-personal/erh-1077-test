@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ERH app</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 40rem; padding: 0 1rem; }
+      @media (prefers-color-scheme: dark) {
+        body { background: #0f1216; color: #eceff4; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>ERH app</h1>
+    <p id="status">Loading…</p>
+    <button id="sign-in" type="button">Sign in</button>
+    <ul id="items"></ul>
+    <form id="add" hidden>
+      <input name="title" maxlength="200" required aria-label="Title" />
+      <button type="submit">Add</button>
+    </form>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

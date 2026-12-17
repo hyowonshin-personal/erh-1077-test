@@ -1,0 +1,15 @@
+{
+  "id": "00000001_items",
+  "changes": [
+    {
+      "kind": "createTable",
+      "table": "items",
+      "columns": [
+        { "name": "item_id", "type": "uuid" },
+        { "name": "title", "type": "text" },
+        { "name": "created_at", "type": "timestamptz" }
+      ],
+      "primaryKey": ["item_id"]
+    }
+  ]
+}
